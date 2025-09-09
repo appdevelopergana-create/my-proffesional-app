@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 // Replace <db_password> with your actual MongoDB password
-const uri = "mongodb+srv://appdevelopergana_db_user:<db_password>@cluster0.pk1fn6h.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+const uri = "mongodb+srv://appdevelopergana_db_user:<AoSgfTMrc05pdoKS.ganaramsaib1f.professional>@cluster0.pk1fn6h.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
 const client = new MongoClient(uri, {
   serverApi: {
